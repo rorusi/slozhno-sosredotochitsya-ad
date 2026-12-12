@@ -4,17 +4,26 @@
     <meta charset="UTF-8" />
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="dark light" />
     <title>Сложно сосредоточиться</title>
+    <link rel="icon" href="./images/favicon.ico" sizes="any" />
+    <link rel="icon" href="./images/icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="./images/mobile-icon.png" />
+    <link rel="stylesheet" href="./fonts/fonts.css" />
+    <link rel="stylesheet" href="./styles/globals.css" />
+    <link rel="stylesheet" href="./styles/variables.css" />
+    <link rel="stylesheet" href="./styles/style.css" />
+    <link rel="stylesheet" href="./styles/dark.css" />
+    <link rel="stylesheet" href="./styles/light.css" />
     <script src="./scripts/script.js"></script>
   </head>
   <body class="page">
     <header class="header decorated-zone">
+      <span class="header__rec" aria-hidden="true">rec</span>
       <nav class="header__theme-menu">
         <ul class="header__theme-menu-list">
           <li class="header__theme-menu-item">
-            <button
-              class="header__theme-menu-button header__theme-menu-button_type_light"
-            >
+            <button class="header__theme-menu-button header__theme-menu-button_type_light">
               День
             </button>
           </li>
@@ -27,14 +36,64 @@
             </button>
           </li>
           <li class="header__theme-menu-item">
-            <button
-              class="header__theme-menu-button header__theme-menu-button_type_dark"
-            >
+            <button class="header__theme-menu-button header__theme-menu-button_type_dark">
               Неон
             </button>
           </li>
         </ul>
       </nav>
+      <h1 class="header__title">no focus</h1>
+      <p class="header__subtitle title-decor">
+        Что делать, когда не можешь делать ничего<br />
+        Или почему нам так сложно сконцентрироваться, особенно когда очень надо
+      </p>
     </header>
+
+    <main class="content">
+      <section class="content__section">
+        <h2 class="content__section-title">Почему сосредоточиться так сложно</h2>
+        <div class="content__cards">
+          <article class="card">
+            <h3 class="card__title title-decor">Многозадачность</h3>
+            <p class="card__text">
+              Особенно сложно сосредоточиться, когда задач много и все они — важные. Где же легендарная многозадачность...
+              <a class="card__link" href="#0" target="_blank">исследования</a>...
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="content__section content__section_layout_columns">
+        <h2 class="content__section-title">Что снижает концентрацию внимания?</h2>
+        <div class="content__cards">
+        </div>
+      </section>
+
+      <section class="content__section">
+        <h2 class="content__section-title">Как концентрироваться лучше, чем золотая рыбка (то есть дольше трёх секунд)</h2>
+        <div class="content__cards">
+          <h3 class="card__title title-decor">5 простых (на самом деле не очень) советов</h3>
+          <article class="card">
+            <h4 class="card__title card__title_weight_regular title-decor">Представьте небо и облака</h4>
+            <p class="card__text">Текст...</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="gallery">
+        <h2 class="gallery__title title-decor">А можно в картинках?</h2>
+        <div class="gallery__list">
+          <img class="gallery__image" src="./images/sunset.png" alt="Закат над горами и морем" loading="lazy" />
+          <img class="gallery__image" src="./images/ice-cream.png" alt="Тарелка с шариками мороженого" loading="lazy" />
+          <img class="gallery__image" src="./images/tape.png" alt="Аудиокассета" loading="lazy" />
+          <img class="gallery__image" src="./images/books.png" alt="Стопка книг с чашкой наверху" loading="lazy" />
+          <img class="gallery__image" src="./images/street.png" alt="Пустая городская улица в розовых тонах" loading="lazy" />
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer decorated-zone">
+      <h2 class="footer__title">focus</h2>
+    </footer>
   </body>
 </html>
